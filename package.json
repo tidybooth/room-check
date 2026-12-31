@@ -1,0 +1,9 @@
+{
+  "name": "room-check",
+  "version": "1.0.0",
+  "description": "Hears how much a room echoes, from 20 seconds of somebody talking. In the browser, nothing is sent.",
+  "type": "module",
+  "exports": { ".": "./room.js", "./element": "./room-check.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
